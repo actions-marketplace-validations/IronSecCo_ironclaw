@@ -29,7 +29,7 @@ ENV CGO_ENABLED=1
 RUN go build -trimpath -ldflags "-s -w" -o /out/sandbox ./cmd/sandbox
 
 # --- runtime stage ----------------------------------------------------------
-FROM debian:bookworm-slim@sha256:88200866dfff7ea7f5cbcb6ec7c8a701889efe6fe859fe64d6990e4b07ea4171 AS runtime
+FROM debian:bookworm-slim@sha256:99c0b25c46d0214d5a2091092e7908907dcaecd6a962cde0ac700acee222b6f3 AS runtime
 
 # libssl3 satisfies the go-sqlcipher dynamic link; ca-certificates is harmless and
 # small. No other packages — the sandbox has network=none and installs nothing.

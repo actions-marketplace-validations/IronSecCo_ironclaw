@@ -16,28 +16,28 @@
 class Ironclaw < Formula
   desc "Security-hardened, self-hosted AI assistant platform (secured Go port)"
   homepage "https://github.com/IronSecCo/ironclaw"
-  version "0.1.530"
+  version "0.1.569"
   license "AGPL-3.0-or-later"
 
   on_macos do
     on_arm do
-      url "https://github.com/IronSecCo/ironclaw/releases/download/v0.1.530/ironclaw_0.1.530_darwin_arm64.tar.gz"
-      sha256 "f977979c8097dde77c95e1d6658ff82c1388b702a85f3412bf64cbb966a2b3bf"
+      url "https://github.com/IronSecCo/ironclaw/releases/download/v0.1.569/ironclaw_0.1.569_darwin_arm64.tar.gz"
+      sha256 "ccc9c9b861daf228a7b9f75c3e1eee086a8886b96dc1a7dc386748f9cd1019a0"
     end
     on_intel do
-      url "https://github.com/IronSecCo/ironclaw/releases/download/v0.1.530/ironclaw_0.1.530_darwin_amd64.tar.gz"
-      sha256 "ac16b4f196c978ecd934fddf924d85b47ebc5c6e909d414c80695c7d1fefc34c"
+      url "https://github.com/IronSecCo/ironclaw/releases/download/v0.1.569/ironclaw_0.1.569_darwin_amd64.tar.gz"
+      sha256 "a6134f692fd1261870492ee09e346d762df576c2e625703c5987c94af52046a4"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/IronSecCo/ironclaw/releases/download/v0.1.530/ironclaw_0.1.530_linux_arm64.tar.gz"
-      sha256 "51ec74dc58e641fac316409e75fb5278ada5e7a32a8769ad358ac8ed1dbfa500"
+      url "https://github.com/IronSecCo/ironclaw/releases/download/v0.1.569/ironclaw_0.1.569_linux_arm64.tar.gz"
+      sha256 "aa80b1d18dddaa95e1b1a019f14e621507284f96e4ed8fee0fea6ba24d0fb219"
     end
     on_intel do
-      url "https://github.com/IronSecCo/ironclaw/releases/download/v0.1.530/ironclaw_0.1.530_linux_amd64.tar.gz"
-      sha256 "accf2505375d47d6f2d6348034b7582e517c358dbc778018803df4bd22763357"
+      url "https://github.com/IronSecCo/ironclaw/releases/download/v0.1.569/ironclaw_0.1.569_linux_amd64.tar.gz"
+      sha256 "461f38c10c15f67e09407ab831eb7add8ed8d76c1c595c9a19ef9e72a959a99b"
     end
   end
 
@@ -56,7 +56,7 @@ class Ironclaw < Formula
         ironctl doctor      # preflight: model creds, toolchain, sockets
 
       For production the control plane usually runs as a container:
-        ghcr.io/ironsecco/ironclaw-controlplane:v0.1.530
+        ghcr.io/ironsecco/ironclaw-controlplane:v0.1.569
       See https://ironsecco.github.io/ironclaw/quickstart/ for the full first-run flow.
     EOS
   end
